@@ -1,0 +1,53 @@
+Uma rota é composta de várias entregas com um portador já vinculado a entrega. Ao utilizar o método “CreateDeliveryServiceRoute” as entregas aparecem automaticamente no aplicativo do portador, na ordem em que foram enviadas. Para isso é obrigatório o envio dos seguintes campos: "Nome completo do cliente"; "Nome completo do entregador"; "Username"(usuário para acesso no aplicativo); "Número do pedido"; "Data da entrega"; "Tipo de deslocamento" (Carro, Moto, Bicicleta, A pé).
+
+
+        private void CriaRota()
+        {
+            var ds = new DlieveServiceClient();
+            var model = new DeliveryServiceRouteItemModel
+            {
+                //Cadastro Cliente
+                CustomerEmail = "Email",
+                CustomerFullName = "Nome Sobrenome",
+                CustomerCPF = "CPF",
+                AddressStreet = "Rua",
+                AddressNumber = "Número",
+                AddressComplement = "Complemento",
+                AddressNeighborhood = "Bairro",
+                AddressCity = "Cidade",
+                PostalCode = "CEP",
+                State = "Estado",
+                CompanyName = "Nome Empresa",
+                CNPJ = "CNPJ",
+                //Info Portador
+                CarrierFullName = "Jackson Five", //not null
+                CarrierCPF = null,
+                CarrierEmail = null,
+                CNPJTransportCompany = null,
+                MobileAreaCode = null,
+                Mobile = null,
+                PhoneAreaCode = null,
+                Phone = null,
+                Username = "jackson_five", //username aplicativo - not null
+
+                //Info Entrega
+                OrderNumber = "987654321",
+                InvoiceOrderOfService = null,
+                Description = "Segunda",
+                DeliveryDateTime = DateTime.Today,//dia da entrega Not Null
+
+                //Info Veículo
+                DisplacementType = "Carro", //Carro/Moto/Caminhão/Bicicleta/ A pé
+                VehicleType = null,//Carro/Moto/Caminhão
+                RegistrationPlate = null
+            };
+
+            List<DeliveryServiceRouteItemModel> list = new List<DeliveryServiceRouteItemModel>();
+            list.Add(model);
+
+            /*
+             * Cria lista de entrega
+             */
+            var result = ds.CreateDeliveryServiceRoute (list, this.Autenticacao());
+   
+        }
