@@ -35,6 +35,7 @@ Uma rota é composta de várias entregas com um portador já vinculado a entrega
                 InvoiceOrderOfService = null,
                 Description = "Segunda",
                 DeliveryDateTime = DateTime.Today,//dia da entrega Not Null
+                IdExternalRouteId = "123456",
 
                 //Info Veículo
                 DisplacementType = "Carro", //Carro/Moto/Caminhão/Bicicleta/ A pé
