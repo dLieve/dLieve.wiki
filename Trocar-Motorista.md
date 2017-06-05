@@ -10,7 +10,7 @@ Para trocar o motorista de uma rota, basta chamar o método "ChangeCarrier" pass
             };
             var result = ds.ChangeCarrier(request, this.Autenticacao());
 
-            //Se tudo ocorreu bem o ErrorCode e ErrorMessem devem vir Null
+            //Se tudo ocorreu bem o ErrorCode e ErrorMessage devem vir Null
             if (result.ErrorCode == null)
             {
                 Console.WriteLine("ErrorMessage = " + result.ErrorMessage);
