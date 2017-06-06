@@ -50,6 +50,7 @@ Uma rota é composta de várias entregas com um portador já vinculado a entrega
                 //Info Entrega
                 OrderNumber = "987654321",
                 InvoiceOrderOfService = null,
+                InvoiceOrderOfServices = serviceList,
                 Description = "Descrição do produto",
                 DeliveryDateTime = DateTime.Today,//dia da entrega Not Null
                 IdExternalRouteId = "123456",
