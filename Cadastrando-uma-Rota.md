@@ -20,7 +20,7 @@ Uma rota é composta de várias entregas com um portador já vinculado a entrega
                 CompanyName = "Nome Empresa",
                 CNPJ = "CNPJ",
                 //Info Portador
-                CarrierFullName = "Jackson Five", //not null
+                CarrierFullName = "Nome Sobrenome", //not null
                 CarrierCPF = null,
                 CarrierEmail = null,
                 CNPJTransportCompany = null,
@@ -28,12 +28,12 @@ Uma rota é composta de várias entregas com um portador já vinculado a entrega
                 Mobile = null,
                 PhoneAreaCode = null,
                 Phone = null,
-                Username = "jackson_five", //username aplicativo - not null
+                Username = "username", //username aplicativo - not null
 
                 //Info Entrega
                 OrderNumber = "987654321",
                 InvoiceOrderOfService = null,
-                Description = "Segunda",
+                Description = "Descrição do produto",
                 DeliveryDateTime = DateTime.Today,//dia da entrega Not Null
                 IdExternalRouteId = "123456",
 
