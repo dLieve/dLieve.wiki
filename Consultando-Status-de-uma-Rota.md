@@ -5,7 +5,8 @@ Para consultar o status das entregas de uma rota, basta chamar o método "GetRou
             var ds = new DlieveServiceClient();
             var request = new DeliveryServiceRouteRequest
             {
-                IdExternalRouteId = "123456"
+                IdExternalRouteId = "123456",
+                InitialDate = DateTime.Now
             };
             var itens = ds.GetRouteItensStatus(request, this.Autenticacao());
 
@@ -24,6 +25,10 @@ Para consultar o status das entregas de uma rota, basta chamar o método "GetRou
                     Console.WriteLine("Número Conhecimento=" + item.CTeNumber);
                     Console.WriteLine("Id Ocorrencias EDI=" + item.IdNonDeliveryReason);
                     Console.WriteLine("Motivo da não entrega =" + item.NonDeliveryDescription);
+                    Console.WriteLine("Data e Hora Entrega Finalizada" + item.DeliveryDateTime);
+                    Console.WriteLine("Data e Hora Entrega Iniciada" + item.StartDisplacementDateTime);
+                    Console.WriteLine("Odômetro Inicial" + item.InitialOdometerValue);
+                    Console.WriteLine("Odômetro Final" + item.FinalOdometerValue);
                     Console.WriteLine("Imagem 1=" + item.FirstImageUrl);
                     Console.WriteLine("Imagem 2=" +item.SecondImageUrl);
                     Console.WriteLine("Imgagem 3=" +item.ThirdImageUrl); 
