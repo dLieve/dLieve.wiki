@@ -20,7 +20,6 @@ Para consultar o status das entregas de uma rota, basta chamar o método "GetRou
                 else
                 {
                     Console.WriteLine("Status Entrega=" + item.IdDeliveryServiceRouteItemStatus);
-                    Console.WriteLine("Lista NotasFiscais/Volumes" + item.InvoiceOrderOfServices);
                     Console.WriteLine("Número Pedido=" + item.OrderNumber);
                     Console.WriteLine("Número Conhecimento=" + item.CTeNumber);
                     Console.WriteLine("Id Ocorrencias EDI=" + item.IdNonDeliveryReason);
