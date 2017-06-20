@@ -1,4 +1,4 @@
-Para consultar o status das entregas de uma rota, basta chamar o método "GetRouteItensStatus" passando o Id da rota. O Id da rota é criado pelo próprio embarcador e enviado pelo método "CreateDeliveryServiceRoute". O atributo "InvoiceOrderOfServices" é uma lista de notas fiscais, que contem para cada Nota Fiscal uma lista de Volumes.
+Para consultar os status dos itens de uma rota, basta chamar o método "GetRouteItensStatus" passando o Id da rota. O Id da rota é criado pelo próprio embarcador e enviado pelo método "CreateDeliveryServiceRoute".
 
         public void ConsultarStatus()
         {
