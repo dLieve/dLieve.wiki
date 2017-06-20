@@ -26,9 +26,6 @@ Para consultar os status dos itens de uma rota, basta chamar o método "GetRoute
                     Console.WriteLine("Id Ocorrencias EDI=" + item.IdNonDeliveryReason);
                     Console.WriteLine("Motivo da não entrega =" + item.NonDeliveryDescription);
                     Console.WriteLine("Data e Hora Entrega Finalizada" + item.DeliveryDateTime);
-                    Console.WriteLine("Data e Hora Entrega Iniciada" + item.StartDisplacementDateTime);
-                    Console.WriteLine("Odômetro Inicial" + item.InitialOdometerValue);
-                    Console.WriteLine("Odômetro Final" + item.FinalOdometerValue);
                     Console.WriteLine("Imagem 1=" + item.FirstImageUrl);
                     Console.WriteLine("Imagem 2=" +item.SecondImageUrl);
                     Console.WriteLine("Imgagem 3=" +item.ThirdImageUrl); 
