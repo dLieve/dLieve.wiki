@@ -6,6 +6,7 @@ Para consultar os status dos itens de uma rota, basta chamar o método "GetRoute
             var request = new DeliveryServiceRouteRequest
             {
                 IdExternalRouteId = "123456",
+                CTeNumber = null,
                 InitialDateTime = DateTime.Now
             };
             var itens = ds.GetRouteItensStatus(request, this.Autenticacao());
