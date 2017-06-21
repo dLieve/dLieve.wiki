@@ -1,4 +1,4 @@
-Para consultar o status de uma ou mais rotas, basta chamar o método
+Para consultar o status de uma ou mais rotas, basta chamar o método "GetRouteStatus", passando como parâmetro o "IdExternalRoute" ou "InitialDateTime".
 
         public void ConsultarStatusRota()
         {
