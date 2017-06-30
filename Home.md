@@ -1,5 +1,5 @@
 
-![](https://s3.amazonaws.com/dlieve.us/dLieve/Logo/Logo.pn)
+![](https://s3.amazonaws.com/dlieve.us/dLieve/Logo/Logo.png)
 
 Bem vindo a dLieve.
 
